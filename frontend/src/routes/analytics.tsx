@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, redirect } from "@tanstack/react-router";
 import {
   AlertCircle,
   BarChart2,
@@ -21,6 +21,9 @@ import { Progress } from "@/components/ui/progress";
 import { analyticsApi, DashboardData } from "@/lib/api";
 
 export const Route = createFileRoute("/analytics")({
+  beforeLoad: () => {
+    throw redirect({ to: "/dashboard" });
+  },
   head: () => ({
     meta: [
       { title: "Analytics - DebugDiary" },

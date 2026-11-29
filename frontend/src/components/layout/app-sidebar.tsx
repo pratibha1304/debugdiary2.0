@@ -1,6 +1,5 @@
 import { Link } from "@tanstack/react-router";
 import {
-  BarChart3,
   BookOpen,
   GitBranch,
   LayoutDashboard,
@@ -18,7 +17,6 @@ const navItems = [
   { title: "Incident Review", to: "/incident-review", icon: ShieldAlert },
   { title: "Search", to: "/search", icon: Search },
   { title: "Repositories", to: "/repositories", icon: GitBranch },
-  { title: "Analytics", to: "/analytics", icon: BarChart3 },
 ] as const;
 
 const linkClass =
